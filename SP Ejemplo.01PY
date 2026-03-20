@@ -1,0 +1,13 @@
+#Edad = aact - anac
+#Declarar Variables
+anac = 0
+aact = 0
+#Datos de salida
+Edad = 0
+# solisitar los datos
+aact = int(input("Dame el año actual:"))
+anac = int(input("Dame el año de nacimiento:"))
+#Calcula la edad
+Edad = aact - anac
+#mostrar
+print(f"si naciste en el año {anac} en el año {aact} tendras {Edad} años")

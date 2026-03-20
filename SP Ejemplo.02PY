@@ -1,0 +1,14 @@
+#Operacion Aritmetica de Divicion
+# d = Num 1 / Num2
+#Declarar Variables de Entrada
+Num1 = 0
+Num2 = 0
+#Declarar Datos de salida
+d = 0
+#pedir los Datos
+Num1 = float(input("dame el numero divisor:"))
+Num2 = float(input("dame el numero dividiendo"))
+#Proceso
+d = Num1 / Num2
+#Mostrar Los Datos De Salida
+print(f"la divicion entre {Num1} y {Num2} es: {d}")
